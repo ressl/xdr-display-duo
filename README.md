@@ -1,4 +1,9 @@
 # XDR Display Duo
+<!-- ressl-badges -->
+[![CI](https://github.com/ressl/xdr-display-duo/actions/workflows/ci.yml/badge.svg)](https://github.com/ressl/xdr-display-duo/actions/workflows/ci.yml)
+[![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-blue.svg)](LICENSE)
+![Swift](https://img.shields.io/badge/Swift-F05138)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-ffdd00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/ressl)
 
 Use the speakers of **two Apple Studio Display XDRs** as one stereo output on macOS, with the volume keys controlling both displays.
 
