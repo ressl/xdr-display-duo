@@ -122,3 +122,11 @@ Afterwards pick a regular output in System Settings → Sound, and delete *XDR D
 ## License
 
 [GPL-3.0](LICENSE). Not affiliated with or endorsed by Apple. *Studio Display* is a trademark of Apple Inc.
+
+---
+
+<!-- ressl-footer -->
+**Robert Ressl** · [ressl.ch](https://ressl.ch) · [@ressl](https://github.com/ressl)
+
+If this project is useful to you, consider supporting development: [Buy Me a Coffee](https://buymeacoffee.com/ressl).
+
