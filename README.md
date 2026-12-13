@@ -1,9 +1,7 @@
 # XDR Display Duo
-<!-- ressl-badges -->
 [![CI](https://github.com/ressl/xdr-display-duo/actions/workflows/ci.yml/badge.svg)](https://github.com/ressl/xdr-display-duo/actions/workflows/ci.yml)
 [![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-blue.svg)](LICENSE)
 ![Swift](https://img.shields.io/badge/Swift-F05138)
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-ffdd00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/ressl)
 
 Use the speakers of **two Apple Studio Display XDRs** as one stereo output on macOS, with the volume keys controlling both displays.
 
@@ -14,6 +12,15 @@ macOS can combine devices into a Multi-Output device, but with two Studio Displa
 - **Mirror:** a volume or mute change on one display, for example from another app, is copied to the other one immediately.
 
 Everything runs as two per-user LaunchAgents. There is no kernel extension, no audio driver and nothing that runs as root.
+
+[Requirements](#requirements) · [Install](#installation) · [Use the volume keys](#usage) · [Troubleshoot](#troubleshooting) · [Uninstall](#uninstall)
+
+[Agent guide](https://github.com/ressl/xdr-display-duo/blob/main/AGENTS.md) · [Documentation index](https://ressl.github.io/xdr-display-duo/llms.txt)
+
+**Before installing:** you need two compatible displays, a local build toolchain
+and permission to enable Input Monitoring for the volume-key helper. For a
+read-only status check after installation, run `xdr-volume get` with the
+installed tools on your PATH.
 
 ## Requirements
 
@@ -130,11 +137,10 @@ Afterwards pick a regular output in System Settings → Sound, and delete *XDR D
 
 ---
 
-<!-- ressl-footer -->
-
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-ffdd00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/ressl)
-
 **Robert Ressl** · [ressl.ch](https://ressl.ch) · [@ressl](https://github.com/ressl)
 
-If this project is useful to you, consider supporting development: [Buy Me a Coffee](https://buymeacoffee.com/ressl).
+## Support the project
 
+If this helped you, [star the repository](https://github.com/ressl/xdr-display-duo) to help others find it.
+You can also support ongoing work through [GitHub Sponsors](https://github.com/sponsors/ressl)
+or [Buy Me a Coffee](https://buymeacoffee.com/ressl). Both are optional.

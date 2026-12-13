@@ -1,0 +1,14 @@
+# XDR Display Duo
+
+> Swift tools and per-user macOS helpers that send stereo audio to two Studio Display XDRs and keep their volume controls in sync.
+
+## Documentation
+
+- [README](https://raw.githubusercontent.com/ressl/xdr-display-duo/main/README.md): What the project does and how to get started.
+- [Agent guide](https://raw.githubusercontent.com/ressl/xdr-display-duo/main/AGENTS.md): Repository layout, constraints and verification steps.
+- [Architecture](https://raw.githubusercontent.com/ressl/xdr-display-duo/main/docs/ARCHITECTURE.md): CoreAudio design and concurrency.
+- [Operations](https://raw.githubusercontent.com/ressl/xdr-display-duo/main/docs/BETRIEB.md): German setup and troubleshooting manual.
+- [Build](https://raw.githubusercontent.com/ressl/xdr-display-duo/main/Makefile): Build targets and hardware-free checks.
+- [Accessibility](https://raw.githubusercontent.com/ressl/xdr-display-duo/main/ACCESSIBILITY.md): Current limitations and how to report a barrier.
+- [Security policy](https://raw.githubusercontent.com/ressl/xdr-display-duo/main/SECURITY.md): How to report a concern privately.
+- [Licence](https://raw.githubusercontent.com/ressl/xdr-display-duo/main/LICENSE): Licence text for this project.
