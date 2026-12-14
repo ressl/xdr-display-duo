@@ -17,10 +17,14 @@ Everything runs as two per-user LaunchAgents. There is no kernel extension, no a
 
 [Agent guide](https://github.com/ressl/xdr-display-duo/blob/main/AGENTS.md) · [Documentation index](https://ressl.github.io/xdr-display-duo/llms.txt)
 
+**Unversioned** · [Changelog](CHANGELOG.md) · [Checks](https://github.com/ressl/xdr-display-duo/actions/workflows/project.yml)
+
 **Before installing:** you need two compatible displays, a local build toolchain
-and permission to enable Input Monitoring for the volume-key helper. For a
-read-only status check after installation, run `xdr-volume get` with the
-installed tools on your PATH.
+and permission to enable Input Monitoring for the volume-key helper.
+
+## Check the current volume
+
+After [installation](#installation), run `xdr-volume get`. A result of `volume=56 mute=0` means the average level is 56 and mute is off. Follow the [signal path](docs/ARCHITECTURE.md) to see how the helpers keep the displays in sync.
 
 ## Requirements
 

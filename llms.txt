@@ -12,3 +12,6 @@
 - [Accessibility](https://raw.githubusercontent.com/ressl/xdr-display-duo/main/ACCESSIBILITY.md): Current limitations and how to report a barrier.
 - [Security policy](https://raw.githubusercontent.com/ressl/xdr-display-duo/main/SECURITY.md): How to report a concern privately.
 - [Licence](https://raw.githubusercontent.com/ressl/xdr-display-duo/main/LICENSE): Licence text for this project.
+## More documentation
+
+- [Changelog](https://raw.githubusercontent.com/ressl/xdr-display-duo/main/CHANGELOG.md)
